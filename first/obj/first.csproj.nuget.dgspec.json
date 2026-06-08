@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Omar\\source\\repos\\first\\first\\first.csproj": {}
+    "C:\\Users\\Omar\\Desktop\\api\\first\\first.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Omar\\source\\repos\\first\\first\\first.csproj": {
+    "C:\\Users\\Omar\\Desktop\\api\\first\\first.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Omar\\source\\repos\\first\\first\\first.csproj",
+        "projectUniqueName": "C:\\Users\\Omar\\Desktop\\api\\first\\first.csproj",
         "projectName": "first",
-        "projectPath": "C:\\Users\\Omar\\source\\repos\\first\\first\\first.csproj",
+        "projectPath": "C:\\Users\\Omar\\Desktop\\api\\first\\first.csproj",
         "packagesPath": "C:\\Users\\Omar\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Omar\\source\\repos\\first\\first\\obj\\",
+        "outputPath": "C:\\Users\\Omar\\Desktop\\api\\first\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -128,7 +128,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300-preview.0.26177.108/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

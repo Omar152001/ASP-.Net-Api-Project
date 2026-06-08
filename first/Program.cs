@@ -121,7 +121,7 @@ namespace first
             app.UseLogging();
 
 
-            // Configure the HTTP request pipeline.
+            
             if (app.Environment.IsDevelopment())
             {
                 app.MapOpenApi();
